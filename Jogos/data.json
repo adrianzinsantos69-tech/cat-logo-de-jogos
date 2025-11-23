@@ -1,0 +1,378 @@
+[
+    {
+        "nome": "The Legend of Zelda: Tears of the Kingdom",
+        "genero": "ação_aventura",
+        "plataforma": "nintendo switch",
+        "link": "https://www.nintendo.com/pt-br/store/products/the-legend-of-zelda-tears-of-the-kingdom-switch/",
+        "imagem": "https://assets.nintendo.com/image/upload/c_fill,w_600/q_auto:best/f_auto/dpr_2.0/ncom/software/switch/70010000063714/e9828b68745172f575854d16ason4749",
+        "descricao": "Uma aventura épica pelas terras e céus de Hyrule te aguarda. Use sua imaginação para criar armas e veículos e desvendar os mistérios do reino."
+    },
+    {
+        "nome": "Baldur's Gate 3",
+        "genero": "rpg",
+        "plataforma": "pc, ps5",
+        "link": "https://www.xbox.com/pt-BR/games/store/baldurs-gate-3/9ND58LQTG09T",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202302/2321/3098481c25259c7c6441a9359965b63d42d75415f28a2a0d.jpg?w=440&thumb=false",
+        "descricao": "Reúna seu grupo e retorne aos Reinos Esquecidos em um conto de companheirismo e traição, sacrifício e sobrevivência, e a atração do poder absoluto."
+    },
+    {
+        "nome": "Hollow Knight",
+        "genero": "metroidvania",
+        "plataforma": "pc, switch, ps4, xbox one",
+        "link": "https://www.nintendo.com/pt-br/store/products/hollow-knight-switch/",
+        "imagem": "https://i.imgur.com/F23p2Zp.jpeg",
+        "descricao": "Explore um vasto reino em ruínas de insetos e heróis. Lute contra criaturas contaminadas e desvende mistérios antigos no coração do reino de Hallownest."
+    },
+    {
+        "nome": "Elden Ring",
+        "genero": "rpg_de_ação",
+        "plataforma": "pc, ps5, ps4, xbox series x/s, xbox one",
+        "link": "https://www.bandainamcoent.com/games/elden-ring",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202108/0410/0J12o63k3l9rbfSJjB2QpS0S.jpg?w=440&thumb=false",
+        "descricao": "Levante-se, Maculado, e seja guiado pela graça para brandir o poder do Anel Prístino e se tornar um Lorde Prístino nas Terras Intermédias."
+    },
+    {
+        "nome": "Cyberpunk 2077",
+        "genero": "rpg_de_ação",
+        "plataforma": "pc, ps5, ps4, xbox series x/s, xbox one",
+        "link": "https://www.cyberpunk.net/",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202311/2813/063b853a9394657a070a3df0a09543690418382b6482ca48.png?w=440&thumb=false",
+        "descricao": "Uma história de ação e aventura de mundo aberto ambientada em Night City, uma megalópole obcecada por poder, glamour e modificação corporal."
+    },
+    {
+        "nome": "Stardew Valley",
+        "genero": "simulação_de_fazenda, rpg",
+        "plataforma": "pc, switch, ps4, xbox one, mobile",
+        "link": "https://www.stardewvalley.net/",
+        "imagem": "https://i.imgur.com/M3T65i7.jpeg",
+        "descricao": "Você herdou a antiga fazenda do seu avô no Vale do Orvalho. Armado com ferramentas de segunda mão e algumas moedas, você partirá para começar sua nova vida."
+    },
+    {
+        "nome": "Red Dead Redemption 2",
+        "genero": "ação_aventura",
+        "plataforma": "pc, ps4, xbox one",
+        "link": "https://www.rockstargames.com/reddeadredemption2/br",
+        "imagem": "https://i.imgur.com/s9x2cWc.jpeg",
+        "descricao": "América, 1899. O fim da era do velho oeste começou. Depois de tudo dar errado num assalto na cidade de Blackwater, Arthur Morgan e a gangue Van der Linde são forçados a fugir."
+    },
+    {
+        "nome": "God of War Ragnarök",
+        "genero": "ação_aventura",
+        "plataforma": "PS5, PS4, PC",
+        "link": "https://www.playstation.com/pt-br/games/god-of-war-ragnarok/",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202207/1210/4xJ8Ok1B2dO1OC2u3V0g7C5g.png?w=440&thumb=false",
+        "descricao": "Junte-se a Kratos e Atreus em uma jornada mítica à procura de respostas antes que o Ragnarök aconteça. Juntos, pai e filho colocarão tudo em risco."
+    },
+    {
+        "nome": "The Witcher 3: Wild Hunt",
+        "genero": "rpg_de_ação",
+        "plataforma": "PC, PS5, PS4, Xbox Series X/S, Xbox One, Switch",
+        "link": "https://www.thewitcher.com/en/witcher3",
+        "imagem": "https://i.imgur.com/Tf54T3I.jpeg",
+        "descricao": "Você é Geralt de Rívia, um mercenário caçador de monstros. À sua disposição, você tem todas as ferramentas do ofício: espadas afiadas, misturas letais e magia de combate."
+    },
+    {
+        "nome": "Minecraft",
+        "genero": "sandbox, sobrevivência",
+        "plataforma": "PC, Mobile, Todas as principais consolas",
+        "link": "https://www.minecraft.net/pt-pt",
+        "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2614/ZpTj72n3z1U6q51A42yA5bAR.png?w=440&thumb=false",
+        "descricao": "Explore mundos infinitos e construa de tudo, desde as casas mais simples até os maiores castelos. Jogue no modo criativo com recursos ilimitados ou minere fundo no modo de sobrevivência."
+    },
+    {
+        "nome": "Hogwarts Legacy",
+        "genero": "rpg_de_ação",
+        "plataforma": "PC, PS5, PS4, Xbox Series X/S, Xbox One, Switch",
+        "link": "https://www.hogwartslegacy.com/pt-br",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202208/0921/d2Lgss8s2a2GgBeu2p5M223Y.png?w=440&thumb=false",
+        "descricao": "Hogwarts Legacy é um RPG de ação imersivo e de mundo aberto ambientado no mundo bruxo. Agora você pode assumir o controle da ação e criar sua própria aventura."
+    },
+    {
+        "nome": "Resident Evil 4",
+        "genero": "survival_horror, ação",
+        "plataforma": "PC, PS5, PS4, Xbox Series X/S",
+        "link": "https://www.residentevil.com/re4/pt-br/",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202210/0706/s4M5o20iA4D5p54aV3fC5a5m.png?w=440&thumb=false",
+        "descricao": "A sobrevivência é apenas o começo. Seis anos se passaram desde o desastre biológico em Raccoon City. Leon S. Kennedy, um dos sobreviventes, foi recrutado como agente."
+    },
+    {
+        "nome": "Diablo IV",
+        "genero": "rpg_de_ação, hack_and_slash",
+        "plataforma": "PC, PS5, PS4, Xbox Series X/S, Xbox One",
+        "link": "https://diablo4.blizzard.com/pt-br/",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202303/0711/f72a6b6582c305a0129a6b82195a125a45c68b6417d7f00f.png?w=440&thumb=false",
+        "descricao": "Junte-se à luta por Santuário em Diablo IV, um RPG de ação e aventura. Vivencie a campanha aclamada pela crítica e o novo conteúdo de temporada."
+    },
+    {
+        "nome": "Grand Theft Auto V",
+        "genero": "ação_aventura",
+        "plataforma": "PC, PS5, PS4, Xbox Series X/S, Xbox One",
+        "link": "https://www.rockstargames.com/br/gta-v",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202203/0718/Y3pg42i9s8U1i6V2233H3k1I.png?w=440&thumb=false",
+        "descricao": "Explore o deslumbrante mundo de Los Santos e Blaine County na experiência definitiva de Grand Theft Auto V, com uma série de atualizações e aprimoramentos técnicos."
+    },
+    {
+        "nome": "Among Us",
+        "genero": "social, casual",
+        "plataforma": "PC, Mobile, Switch, PS4, PS5, Xbox One, Xbox Series X/S",
+        "link": "https://www.innersloth.com/games/among-us/",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202110/2112/RTb158664xJcKj2DE2qOMs4w.png?w=440&thumb=false",
+        "descricao": "Um jogo de trabalho em equipe e traição para 4-15 jogadores no espaço! Prepare sua nave, mas cuidado, pois um ou mais impostores estão determinados a matar a todos."
+    },
+    {
+        "nome": "Final Fantasy VII Rebirth",
+        "genero": "rpg_de_ação",
+        "plataforma": "PS5",
+        "link": "https://ffvii.square-enix-games.com/pt-br/games/rebirth/",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202309/1319/327c653a253d3e69a370b46a0a20f5454657788a51443f29.png?w=440&thumb=false",
+        "descricao": "A jornada desconhecida continua... Após escaparem da cidade distópica de Midgar, Cloud e seus amigos partem em uma jornada pelo planeta em busca de Sephiroth."
+    },
+    {
+        "nome": "Forza Horizon 5",
+        "genero": "corrida",
+        "plataforma": "PC, Xbox Series X/S, Xbox One",
+        "link": "https://www.xbox.com/pt-BR/games/forza-horizon-5",
+        "imagem": "https://i.imgur.com/mUUnLhD.jpeg",
+        "descricao": "Sua maior aventura Horizon te espera! Explore as paisagens vibrantes e em constante evolução do México com uma ação de direção ilimitada e divertida em centenas dos melhores carros do mundo."
+    },
+    {
+        "nome": "The Last of Us Part I",
+        "genero": "ação_aventura, survival_horror",
+        "plataforma": "PS5, PC",
+        "link": "https://www.playstation.com/pt-br/games/the-last-of-us-part-i/",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0720/eILZuV2a7n3r2fza8f5nLDE3.png?w=440&thumb=false",
+        "descricao": "Vivencie a história emocionante e os personagens inesquecíveis de The Last of Us, vencedor de mais de 200 prêmios de Jogo do Ano, agora refeito para o PlayStation 5 e PC."
+    },
+    {
+        "nome": "Sekiro: Shadows Die Twice",
+        "genero": "ação_aventura",
+        "plataforma": "PC, PS4, Xbox One",
+        "link": "https://www.activision.com/br/pt/games/sekiro/sekiro-shadows-die-twice",
+        "imagem": "https://i.imgur.com/bBvL63I.jpeg",
+        "descricao": "Neste premiado jogo da FromSoftware, explore o Japão Sengoku do final do século XVI, um período brutal de conflitos constantes, enquanto você assume o papel do 'lobo de um braço só'."
+    },
+    {
+        "nome": "Persona 5 Royal",
+        "genero": "rpg",
+        "plataforma": "PC, PS5, PS4, Xbox Series X/S, Xbox One, Switch",
+        "link": "https://www.atlus.com/persona5/royal/",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0201/nU3Vp1MhM52y5s2a1a0520a1.png?w=440&thumb=false",
+        "descricao": "Prepare-se para a premiada experiência de RPG nesta edição definitiva de Persona 5 Royal, com um tesouro de conteúdo para download incluído!"
+    },
+    {
+        "nome": "Super Mario Odyssey",
+        "genero": "plataforma, ação_aventura",
+        "plataforma": "Nintendo Switch",
+        "link": "https://www.nintendo.com/pt-br/store/products/super-mario-odyssey-switch/",
+        "imagem": "https://assets.nintendo.com/image/upload/c_fill,w_600/q_auto:best/f_auto/dpr_2.0/ncom/software/switch/70010000001130/c42553b4fd03a2c91e8cf039322b3630b25a9a50ac731f543b4b33339c182b53",
+        "descricao": "Junte-se a Mario em uma enorme aventura 3D ao redor do mundo e use suas novas habilidades incríveis para resgatar a Princesa Peach das garras do Bowser!"
+    },
+    {
+        "nome": "Animal Crossing: New Horizons",
+        "genero": "simulação_social",
+        "plataforma": "Nintendo Switch",
+        "link": "https://www.nintendo.com/pt-br/store/products/animal-crossing-new-horizons-switch/",
+        "imagem": "https://assets.nintendo.com/image/upload/c_fill,w_600/q_auto:best/f_auto/dpr_2.0/ncom/software/switch/70010000027619/9989957eae3a6b54b2b899d95a985b34e426f316a317c29b15b2b9845448a08d",
+        "descricao": "Fuja para uma ilha deserta e crie seu próprio paraíso enquanto explora, cria e personaliza em Animal Crossing: New Horizons."
+    },
+    {
+        "nome": "Mass Effect Legendary Edition",
+        "genero": "rpg_de_ação",
+        "plataforma": "PC, PS4, Xbox One",
+        "link": "https://www.ea.com/pt-br/games/mass-effect/mass-effect-legendary-edition",
+        "imagem": "https://i.imgur.com/uV0Jtqg.jpeg",
+        "descricao": "Uma pessoa é tudo o que se interpõe entre a humanidade e a maior ameaça que já enfrentou. Reviva a lenda do Comandante Shepard na aclamada trilogia Mass Effect."
+    },
+    {
+        "nome": "Portal 2",
+        "genero": "puzzle, plataforma",
+        "plataforma": "PC, PS3, Xbox 360, Switch",
+        "link": "https://www.thinkwithportals.com/",
+        "imagem": "https://i.imgur.com/mX5d3tV.jpeg",
+        "descricao": "O 'Teste de Dispositivo Cooperativo' foi considerado 'o melhor jogo cooperativo de todos os tempos' pela GamesRadar. Pense com portais."
+    },
+    {
+        "nome": "Celeste",
+        "genero": "plataforma",
+        "plataforma": "PC, Switch, PS4, Xbox One",
+        "link": "https://www.celestegame.com/",
+        "imagem": "https://i.imgur.com/o2YQh0a.jpeg",
+        "descricao": "Ajude Madeline a sobreviver a seus demônios internos em sua jornada até o topo da Montanha Celeste, neste jogo de plataforma super afiado dos criadores de TowerFall."
+    },
+    {
+        "nome": "Hades",
+        "genero": "roguelike, rpg_de_ação",
+        "plataforma": "PC, Switch, PS4, PS5, Xbox One, Xbox Series X/S",
+        "link": "https://www.supergiantgames.com/games/hades/",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202106/2909/T0Z9l2cr2d2aK8i2kXg6lqGu.png?w=440&thumb=false",
+        "descricao": "Desafie o deus dos mortos enquanto você batalha para sair do Submundo neste 'roguelike' dos criadores de Bastion, Transistor e Pyre."
+    },
+    {
+        "nome": "Disco Elysium - The Final Cut",
+        "genero": "rpg",
+        "plataforma": "PC, PS4, PS5, Switch, Xbox One, Xbox Series X/S",
+        "link": "https://discoelysium.com/",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202012/0214/aoiuS23uS4o2eDBRz5aN25aN.png?w=440&thumb=false",
+        "descricao": "Um RPG inovador de mundo aberto. Você é um detetive com um sistema de habilidades único à sua disposição e um quarteirão inteiro para desbravar. Interrogue personagens inesquecíveis, desvende assassinatos ou aceite subornos."
+    },
+    {
+        "nome": "It Takes Two",
+        "genero": "ação_aventura, plataforma",
+        "plataforma": "PC, PS4, PS5, Xbox One, Xbox Series X/S, Switch",
+        "link": "https://www.ea.com/pt-br/games/it-takes-two",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202011/1323/b0d4ah6s0wCI0z2o0y5eS3RF.png?w=440&thumb=false",
+        "descricao": "Embarque na jornada mais maluca da sua vida em It Takes Two, uma aventura de plataforma inovadora criada exclusivamente para o modo cooperativo."
+    },
+    {
+        "nome": "Street Fighter 6",
+        "genero": "luta",
+        "plataforma": "PC, PS4, PS5, Xbox Series X/S",
+        "link": "https://www.streetfighter.com/6/pt-br/",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202212/0709/v2LqHQOANi2o2a0y5eS3RF.png?w=440&thumb=false",
+        "descricao": "O mais novo lutador da Capcom, com novos modos inovadores e visuais de última geração. Street Fighter 6 tem algo para todos os fãs de jogos de luta."
+    },
+    {
+        "nome": "Mortal Kombat 1",
+        "genero": "luta",
+        "plataforma": "PC, PS5, Xbox Series X/S, Switch",
+        "link": "https://www.mortalkombat.com/pt-br",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202305/1714/a56e3f5b058359466b3b5e477e235a5a5657788a51443f29.png?w=440&thumb=false",
+        "descricao": "Descubra um Universo renascido de Mortal Kombat criado pelo Deus do Fogo Liu Kang. Mortal Kombat 1 inaugura uma nova era da icônica franquia."
+    },
+    {
+        "nome": "Alan Wake 2",
+        "genero": "survival_horror",
+        "plataforma": "PC, PS5, Xbox Series X/S",
+        "link": "https://www.alanwake.com/pt-br/alan-wake-2/",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2318/a56e3f5b058359466b3b5e477e235a5a5657788a51443f29.png?w=440&thumb=false",
+        "descricao": "Uma série de assassinatos ritualísticos ameaça Bright Falls. Saga Anderson, uma agente do FBI, chega para investigar. Enquanto isso, Alan Wake, um escritor preso em um pesadelo, escreve uma história sombria para moldar a realidade."
+    },
+    {
+        "nome": "Lies of P",
+        "genero": "rpg_de_ação",
+        "plataforma": "PC, PS4, PS5, Xbox One, Xbox Series X/S",
+        "link": "https://www.liesofp.com/",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202302/2014/a56e3f5b058359466b3b5e477e235a5a5657788a51443f29.png?w=440&thumb=false",
+        "descricao": "Você é um boneco criado por Geppetto que está preso em uma teia de mentiras com monstros inimagináveis e figuras não confiáveis. Desperte na cidade de Krat, um lugar tomado pela loucura e sede de sangue."
+    },
+    {
+        "nome": "Dave the Diver",
+        "genero": "aventura, rpg, simulação",
+        "plataforma": "PC, Switch",
+        "link": "https://mintrocketgames.com/en/davethediver",
+        "imagem": "https://i.imgur.com/q2y2n6B.jpeg",
+        "descricao": "Explore o misterioso Poço Azul durante o dia e administre um restaurante de sushi exótico à noite. Desvende os mistérios, pesque e divirta-se nesta aventura."
+    },
+    {
+        "nome": "Marvel's Spider-Man 2",
+        "genero": "ação_aventura",
+        "plataforma": "PS5",
+        "link": "https://www.playstation.com/pt-br/games/marvels-spider-man-2/",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202306/1219/a56e3f5b058359466b3b5e477e235a5a5657788a51443f29.png?w=440&thumb=false",
+        "descricao": "Os Spider-Men, Peter Parker e Miles Morales, retornam para uma nova e emocionante aventura na aclamada franquia. Alterne entre os dois enquanto eles enfrentam o vilão Venom."
+    },
+    {
+        "nome": "Valorant",
+        "genero": "tiro_tatico, fps",
+        "plataforma": "PC",
+        "link": "https://playvalorant.com/pt-br/",
+        "imagem": "https://i.imgur.com/Yg3hS1g.jpeg",
+        "descricao": "Um jogo de tiro tático 5v5 focado em personagens, onde a criatividade é sua maior arma. Misture seu estilo e experiência em um cenário global e competitivo."
+    },
+    {
+        "nome": "Fall Guys",
+        "genero": "party, plataforma",
+        "plataforma": "PC, PS4, PS5, Xbox One, Xbox Series X/S, Switch",
+        "link": "https://www.fallguys.com/pt-BR",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202205/1610/a56e3f5b058359466b3b5e477e235a5a5657788a51443f29.png?w=440&thumb=false",
+        "descricao": "Você está convidado a mergulhar e desviar em seu caminho para a vitória no panteão da falta de jeito. Jogue de graça com amigos em uma competição caótica e colorida pela coroa."
+    },
+    {
+        "nome": "Genshin Impact",
+        "genero": "rpg_de_ação, mundo_aberto",
+        "plataforma": "PC, PS4, PS5, Mobile",
+        "link": "https://genshin.hoyoverse.com/pt/",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202309/2010/a56e3f5b058359466b3b5e477e235a5a5657788a51443f29.png?w=440&thumb=false",
+        "descricao": "Viaje por Teyvat para encontrar seu irmão gêmeo perdido e desvendar os mistérios de Genshin Impact. Explore um mundo vasto, junte-se a uma variedade de personagens e desvende inúmeros mistérios."
+    },
+    {
+        "nome": "Starfield",
+        "genero": "rpg_de_ação",
+        "plataforma": "PC, Xbox Series X/S",
+        "link": "https://bethesda.net/pt/game/starfield",
+        "imagem": "https://i.imgur.com/3xL0Yl8.jpeg",
+        "descricao": "Starfield é o primeiro novo universo em mais de 25 anos da Bethesda Game Studios. Neste RPG de última geração ambientado entre as estrelas, crie qualquer personagem que desejar e explore com liberdade incomparável."
+    },
+    {
+        "nome": "Overwatch 2",
+        "genero": "tiro_tatico, fps",
+        "plataforma": "PC, PS4, PS5, Xbox One, Xbox Series X/S, Switch",
+        "link": "https://overwatch.blizzard.com/pt-br/",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202209/2821/xV2a7n3r2fza8f5nLDE3.png?w=440&thumb=false",
+        "descricao": "Um jogo de tiro em equipe gratuito e em constante evolução, ambientado em um futuro otimista, onde cada partida é uma batalha 5v5 definitiva."
+    },
+    {
+        "nome": "Apex Legends",
+        "genero": "battle_royale, fps",
+        "plataforma": "PC, PS4, PS5, Xbox One, Xbox Series X/S, Switch",
+        "link": "https://www.ea.com/pt-br/games/apex-legends",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202302/2014/b0d4ah6s0wCI0z2o0y5eS3RF.png?w=440&thumb=false",
+        "descricao": "Conquiste com personalidade em Apex Legends, um jogo de tiro de heróis gratuito onde personagens lendários com habilidades poderosas se unem para lutar por fama e fortuna nos limites da Fronteira."
+    },
+    {
+        "nome": "Fortnite",
+        "genero": "battle_royale, sandbox",
+        "plataforma": "PC, PS4, PS5, Xbox One, Xbox Series X/S, Switch, Mobile",
+        "link": "https://www.fortnite.com/",
+        "imagem": "https://i.imgur.com/Ww5aG1G.jpeg",
+        "descricao": "Um Battle Royale gratuito com vários modos de jogo para todos os tipos de jogadores. Assista a um show, construa ilhas ou lute para ser o último sobrevivente."
+    },
+    {
+        "nome": "League of Legends",
+        "genero": "moba",
+        "plataforma": "PC",
+        "link": "https://www.leagueoflegends.com/pt-br/",
+        "imagem": "https://i.imgur.com/sY2wP2G.jpeg",
+        "descricao": "Um jogo de estratégia em equipe onde dois times de cinco campeões poderosos se enfrentam para destruir a base um do outro. Escolha entre mais de 140 campeões para fazer jogadas épicas."
+    },
+    {
+        "nome": "Dead Cells",
+        "genero": "roguelike, metroidvania",
+        "plataforma": "PC, PS4, Xbox One, Switch, Mobile",
+        "link": "https://dead-cells.com/",
+        "imagem": "https://i.imgur.com/pT2aZfA.jpeg",
+        "descricao": "Um jogo de ação e plataforma 'roguevania'. Explore um castelo em constante mudança... supondo que você consiga lutar para passar por seus guardiões em combates 2D frenéticos."
+    },
+    {
+        "nome": "Cuphead",
+        "genero": "plataforma, run_and_gun",
+        "plataforma": "PC, PS4, Xbox One, Switch",
+        "link": "https://cupheadgame.com/",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202007/2313/a56e3f5b058359466b3b5e477e235a5a5657788a51443f29.png?w=440&thumb=false",
+        "descricao": "Um jogo de ação e plataforma clássico focado em batalhas de chefes. Inspirado nos desenhos animados dos anos 1930, os visuais e o áudio são criados com as mesmas técnicas da época."
+    },
+    {
+        "nome": "The Elder Scrolls V: Skyrim",
+        "genero": "rpg_de_ação",
+        "plataforma": "PC, PS4, PS5, Xbox One, Xbox Series X/S, Switch",
+        "link": "https://bethesda.net/pt/game/skyrim",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202108/0410/0J12o63k3l9rbfSJjB2QpS0S.jpg?w=440&thumb=false",
+        "descricao": "Vencedor de mais de 200 prêmios de Jogo do Ano, Skyrim Special Edition dá vida à fantasia épica com detalhes impressionantes. A Edição Especial inclui o jogo e complementos aclamados pela crítica."
+    },
+    {
+        "nome": "Bloodborne",
+        "genero": "rpg_de_ação",
+        "plataforma": "PS4",
+        "link": "https://www.playstation.com/pt-br/games/bloodborne/",
+        "imagem": "https://image.api.playstation.com/vulcan/img/rnd/202010/2614/ZpTj72n3z1U6q51A42yA5bAR.png?w=440&thumb=false",
+        "descricao": "Cace seus pesadelos. Um viajante solitário. Uma cidade amaldiçoada. Um mistério mortal que consome tudo o que toca. Enfrente seus medos ao entrar na cidade em ruínas de Yharnam."
+    },
+    {
+        "nome": "Ghost of Tsushima",
+        "genero": "ação_aventura, stealth",
+        "plataforma": "PS4, PS5, PC",
+        "link": "https://www.playstation.com/pt-br/games/ghost-of-tsushima/",
+        "imagem": "https://image.api.playstation.com/vulcan/ap/rnd/202107/0109/a56e3f5b058359466b3b5e477e235a5a5657788a51443f29.png?w=440&thumb=false",
+        "descricao": "No final do século XIII, o império mongol devastou nações inteiras em sua campanha para conquistar o Oriente. A Ilha de Tsushima é tudo o que resta entre o Japão e uma enorme frota de invasão mongol."
+    }
+]
